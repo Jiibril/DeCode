@@ -32,17 +32,6 @@ The network has no required hosting provider, central account system, or canonic
 - Allow independent clients, indexers, and communities.
 - Keep protocol participation permissionless.
 
-## Non-goals
-
-This project does not aim to:
-
-- Replace Git with a new version-control system.
-- Operate a centralized code-hosting platform.
-- Require a blockchain, token, or cryptocurrency.
-- Guarantee that peers store repositories forever.
-- Prevent clients or communities from moderating their own indexes.
-- Provide immunity from copyright or other laws.
-
 ## Proposed workflow
 
 The command names below describe the intended interface. They are not implemented yet.
